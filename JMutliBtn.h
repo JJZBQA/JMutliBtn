@@ -22,7 +22,7 @@
 #endif
 
 #ifndef LONG_REPEAT_TICKS
-#define LONG_REPEAT_TICKS (60 / TICKS_INTERVAL) // 长按重复时间
+#define LONG_REPEAT_TICKS (60 / TICKS_INTERVAL) // 长按重复时间60ms
 #endif
 
 #ifndef PRESS_REPEAT_MAX_NUM
